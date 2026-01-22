@@ -1,0 +1,126 @@
+# 🍝 Panucci Ristorante
+
+<div align="center">
+  <img src="assets/images/lasagna-bolognese.jpg" alt="Panucci Ristorante" width="200"/>
+  
+  **Aplicativo mobile de cardápio digital para o Ristorante Panucci**
+  
+  [![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)](https://flutter.dev)
+  [![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)](https://dart.dev)
+</div>
+
+## 📖 Sobre o Projeto
+
+Aplicativo mobile desenvolvido em Flutter que apresenta o cardápio digital do Ristorante Panucci. O app oferece uma interface moderna e intuitiva com navegação por abas, destacando os pratos principais, menu completo e bebidas do restaurante.
+
+**Desenvolvido durante o curso:** *Flutter: aplicando constraints e implementando layouts responsivos* da [Alura](https://www.alura.com.br/) no programa **Santander Imersão Digital - Desenvolvimento Mobile**.
+
+## ✨ Funcionalidades
+
+- 🌟 **Destaques**: Visualização dos pratos em destaque do restaurante com descrições detalhadas
+- 🍽️ **Menu**: Cardápio completo com todos os pratos disponíveis
+- 🍹 **Bebidas**: Seção dedicada às bebidas do estabelecimento
+- 📱 **Interface Responsiva**: Layout adaptável a diferentes tamanhos de tela
+- 🎨 **Material Design 3**: Interface moderna seguindo as diretrizes do Material Design 3
+- 🧭 **Navegação Intuitiva**: Bottom Navigation Bar e Drawer para fácil navegação
+
+## 🛠️ Tecnologias Utilizadas
+
+- **Flutter 3.38.5** - Framework multiplataforma
+- **Dart 3.10.4** - Linguagem de programação
+- **Material Design 3** - Sistema de design
+- **Android Gradle Plugin 8.6.0** - Build system Android
+- **Gradle 8.7** - Ferramenta de automação de build
+- **Kotlin 2.1.0** - Linguagem para desenvolvimento Android
+- **Widgets Customizados** - Componentização e reutilização de código
+
+## 📱 Screenshots
+
+> _Screenshots serão adicionados em breve_
+
+## 🚀 Como Executar o Projeto
+
+### Pré-requisitos
+
+- Flutter SDK instalado ([Guia de instalação](https://docs.flutter.dev/get-started/install))
+- Editor de código (VS Code, Android Studio, etc.)
+- Emulador ou dispositivo físico para testes
+
+### Passo a Passo
+
+1. **Clone o repositório**
+```bash
+git clone https://github.com/OYanEnrique/panucci-ristorante-flutter.git
+cd panucci-ristorante-flutter
+```
+
+2. **Instale as dependências**
+```bash
+flutter pub get
+```
+
+3. **Execute o aplicativo**
+```bash
+flutter run
+```
+
+## 📂 Estrutura do Projeto
+
+```
+lib/
+├── main.dart                      # Ponto de entrada do app
+├── cardapio.dart                  # Dados do cardápio
+├── components/                    # Componentes reutilizáveis
+│   ├── counter_component.dart
+│   ├── drink_item.dart
+│   ├── food_item.dart
+│   ├── highlight_item.dart
+│   ├── main_drawer.dart
+│   ├── order_item.dart
+│   ├── payment_method.dart
+│   └── payment_total.dart
+├── screens/                       # Telas do aplicativo
+│   ├── highlights.dart
+│   └── home.dart
+└── themes/                        # Temas e cores
+    └── app_colors.dart
+```
+
+## 🎨 Design e Layout
+
+O projeto implementa conceitos de:
+- **Constraints** no Flutter
+- **Layouts Responsivos** para diferentes tamanhos de tela
+- **Componentização** para reutilização de código
+- **Material Design 3** para uma interface moderna
+
+## 📚 Aprendizados
+
+Este projeto foi desenvolvido como parte do curso da Alura, onde foram aplicados conceitos importantes:
+- Gerenciamento de estado com StatefulWidget
+- Criação de componentes customizados
+- Navegação entre telas
+- Implementação de Bottom Navigation Bar
+- Uso de Drawer para menu lateral
+- Aplicação de constraints e layouts responsivos
+
+## 👨‍💻 Autor
+
+**Yan Enrique**
+- GitHub: [@OYanEnrique](https://github.com/OYanEnrique)
+
+## 📄 Licença
+
+Este projeto foi desenvolvido para fins educacionais durante o programa Santander Imersão Digital.
+
+## 🙏 Agradecimentos
+
+- [Alura](https://www.alura.com.br/) - Pela excelente qualidade do curso
+- [Santander](https://www.santander.com.br/) - Pelo programa de Imersão Digital
+- Comunidade Flutter - Pelo suporte e documentação
+
+---
+
+<div align="center">
+  Desenvolvido com 💜 durante a Santander Imersão Digital
+</div>
