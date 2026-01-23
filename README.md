@@ -19,7 +19,10 @@ Aplicativo mobile desenvolvido em Flutter que apresenta o cardápio digital do R
 
 - 🌟 **Destaques**: Visualização dos pratos em destaque do restaurante com descrições detalhadas
 - 🍽️ **Menu**: Cardápio completo com todos os pratos disponíveis
-- 🍹 **Bebidas**: Seção dedicada às bebidas do estabelecimento
+- 🍹 **Bebidas**: Seção dedicada às bebidas do estabelecimento com layout em grade
+- 🛒 **Checkout**: Tela de finalização de pedidos com resumo e pagamento
+- 📝 **Gestão de Pedidos**: Visualização de itens do pedido com imagens e preços
+- 💳 **Métodos de Pagamento**: Seleção de forma de pagamento para finalizar compras
 - 📱 **Interface Responsiva**: Layout adaptável a diferentes tamanhos de tela
 - 🎨 **Material Design 3**: Interface moderna seguindo as diretrizes do Material Design 3
 - 🧭 **Navegação Intuitiva**: Bottom Navigation Bar e Drawer para fácil navegação
@@ -71,17 +74,20 @@ lib/
 ├── main.dart                      # Ponto de entrada do app
 ├── cardapio.dart                  # Dados do cardápio
 ├── components/                    # Componentes reutilizáveis
-│   ├── counter_component.dart
-│   ├── drink_item.dart
-│   ├── food_item.dart
-│   ├── highlight_item.dart
-│   ├── main_drawer.dart
-│   ├── order_item.dart
-│   ├── payment_method.dart
-│   └── payment_total.dart
+│   ├── counter_component.dart     # Contador para quantidade
+│   ├── drink_item.dart            # Item de bebida do cardápio
+│   ├── food_item.dart             # Item de comida do cardápio
+│   ├── highlight_item.dart        # Item em destaque
+│   ├── main_drawer.dart           # Menu lateral
+│   ├── order_item.dart            # Item do pedido no checkout
+│   ├── payment_method.dart        # Seletor de método de pagamento
+│   └── payment_total.dart         # Total do pedido
 ├── screens/                       # Telas do aplicativo
-│   ├── highlights.dart
-│   └── home.dart
+│   ├── checkout.dart              # Tela de finalização do pedido
+│   ├── drink_menu.dart            # Menu de bebidas
+│   ├── food_menu.dart             # Menu de comidas
+│   ├── highlights.dart            # Destaques do restaurante
+│   └── home.dart                  # Tela principal com navegação
 └── themes/                        # Temas e cores
     └── app_colors.dart
 ```
@@ -90,16 +96,23 @@ lib/
 
 O projeto implementa conceitos de:
 - **Constraints** no Flutter
+- **CustomScrollView** com Slivers para listas eficientes
+- **Grid Layout** para exibição de bebidas
+- **Floating Action Button** para acesso rápido ao checkout
 - **Layouts Responsivos** para diferentes tamanhos de tela
 - **Componentização** para reutilização de código
 - **Material Design 3** para uma interface moderna
 
 ## 📚 Aprendizados
 
-Este projeto foi desenvolvido como parte do curso da Alura, onde foram aplicados conceitos importantes:
-- Gerenciamento de estado com StatefulWidget
-- Criação de componentes customizados
-- Navegação entre telas
+Este projeto foi desenv com Navigator
+- Implementação de Bottom Navigation Bar
+- Uso de Drawer para menu lateral
+- Aplicação de constraints e layouts responsivos
+- CustomScrollView e Slivers para performance
+- SliverGrid para layouts em grade
+- SliverList para listas dinâmicas
+- Componentização de elementos de UI (pedidos, pagamentos)
 - Implementação de Bottom Navigation Bar
 - Uso de Drawer para menu lateral
 - Aplicação de constraints e layouts responsivos
