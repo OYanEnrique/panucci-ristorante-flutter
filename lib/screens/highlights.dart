@@ -16,7 +16,22 @@ class Highlights extends StatelessWidget {
             padding: EdgeInsets.only(bottom: 8.0),
             child: Text("Destaques", textAlign: TextAlign.center, style: TextStyle(fontFamily: 'Caveat', fontSize: 32),),
           ),),
-          SliverList(delegate: SliverChildBuilderDelegate((context, index) {
+          MediaQuery.of(context).orientation == Orientation.portrait ? const _portraitList() : const _landscapeList(),
+          
+        ],
+      )
+    );
+
+  }
+}
+
+class _portraitList extends StatelessWidget {
+  const _portraitList({super.key});
+  final List items = destaques;
+
+  @override
+  Widget build(BuildContext context) {
+    return SliverList(delegate: SliverChildBuilderDelegate((context, index) {
             return HighlightItem(
               imageURI: items[index]['image'],
               itemTitle: items[index]['name'],
@@ -26,10 +41,33 @@ class Highlights extends StatelessWidget {
           },
           childCount: items.length,
           
-          ),),
-        ],
-      )
-    );
+          ),);
+  }
+}
 
+class _landscapeList extends StatelessWidget {
+  const _landscapeList({super.key});
+  final List items = destaques;
+
+  @override
+  Widget build(BuildContext context) {
+    return SliverGrid(
+      delegate: SliverChildBuilderDelegate((context,index){
+        return HighlightItem(
+              imageURI: items[index]['image'],
+              itemTitle: items[index]['name'],
+              itemPrice: items[index]['price'],
+              itemDescription: items[index]['description'],
+            );
+    }, 
+    childCount: items.length), 
+    gridDelegate: SliverGridDelegateWithFixedCrossAxisCount(
+      crossAxisCount: 2,
+      crossAxisSpacing: 8,
+      mainAxisSpacing: 8,
+      childAspectRatio: 1.2,
+      
+      
+      ),);
   }
 }
