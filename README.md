@@ -23,7 +23,8 @@ Aplicativo mobile desenvolvido em Flutter que apresenta o cardápio digital do R
 - 🛒 **Checkout**: Tela de finalização de pedidos com resumo e pagamento
 - 📝 **Gestão de Pedidos**: Visualização de itens do pedido com imagens e preços
 - 💳 **Métodos de Pagamento**: Seleção de forma de pagamento para finalizar compras
-- 📱 **Interface Responsiva**: Layout adaptável a diferentes tamanhos de tela
+- 📱 **Interface Responsiva**: Layout adaptável a diferentes tamanhos de tela e orientações
+- 🔄 **Layouts Adaptativos**: Suporte para orientação portrait e landscape
 - 🎨 **Material Design 3**: Interface moderna seguindo as diretrizes do Material Design 3
 - 🧭 **Navegação Intuitiva**: Bottom Navigation Bar e Drawer para fácil navegação
 
@@ -98,24 +99,25 @@ O projeto implementa conceitos de:
 - **Constraints** no Flutter
 - **CustomScrollView** com Slivers para listas eficientes
 - **Grid Layout** para exibição de bebidas
+- **Layouts Responsivos** com detecção de orientação (portrait/landscape)
+- **MediaQuery** para adaptar layouts a diferentes orientações
 - **Floating Action Button** para acesso rápido ao checkout
-- **Layouts Responsivos** para diferentes tamanhos de tela
 - **Componentização** para reutilização de código
 - **Material Design 3** para uma interface moderna
 
 ## 📚 Aprendizados
 
-Este projeto foi desenv com Navigator
+Este projeto foi desenvolvido com foco em:
+- Navegação entre telas com Navigator
 - Implementação de Bottom Navigation Bar
 - Uso de Drawer para menu lateral
 - Aplicação de constraints e layouts responsivos
 - CustomScrollView e Slivers para performance
-- SliverGrid para layouts em grade
+- SliverGrid para layouts em grade adaptativos
 - SliverList para listas dinâmicas
 - Componentização de elementos de UI (pedidos, pagamentos)
-- Implementação de Bottom Navigation Bar
-- Uso de Drawer para menu lateral
-- Aplicação de constraints e layouts responsivos
+- Detecção e resposta a mudanças de orientação
+- Criação de layouts adaptativos para portrait e landscape
 
 ## 👨‍💻 Autor
 
